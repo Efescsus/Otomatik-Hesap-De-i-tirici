@@ -1,2 +1,2 @@
-# Otomatik-Hesap-De-i-tirici
+# Otomatik-Hesap-Degistirici
 Bu uygulama belirli platformlarda ki birden fazla olan hesaplarınızı her seferinde giriş bilgileri istemeden otomatik olarak giriş yapmanızı sağlar.
